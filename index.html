@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AeroPod – Rumah Modular Tanpa AC</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f6f6f6; color:#222; }
+    header { background:#0a3d2e; color:white; padding:20px; position:sticky; top:0; }
+    header nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    .hero { background:#d7efe5; padding:80px 20px; text-align:center; }
+    .hero h1 { font-size:42px; margin-bottom:10px; }
+    .section { padding:60px 20px; max-width:1100px; margin:auto; }
+    .card { background:white; padding:25px; border-radius:15px; margin-bottom:20px; box-shadow:0 4px 12px rgba(0,0,0,0.08);}    
+    footer { background:#0a3d2e; padding:20px; text-align:center; color:white; margin-top:40px;}    
+    .grid { display:grid; gap:20px; }
+    @media(min-width:800px){ .grid-3 { grid-template-columns:repeat(3,1fr);} .grid-2 { grid-template-columns:repeat(2,1fr);} }
+    .btn { background:#0a3d2e; padding:12px 22px; color:white; border-radius:8px; text-decoration:none; display:inline-block; }
+    .image-box { width:100%; height:220px; background:#ccc; border-radius:12px; margin-bottom:10px; text-align:center; display:flex; justify-content:center; align-items:center; font-weight:bold; color:#555; }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#produk">Produk</a>
+    <a href="#gallery">Prototype</a>
+    <a href="#blog">Blog</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>AeroPod</h1>
+  <p>Rumah Modular Tropis dengan Sistem Ventilasi Pasif AeroFlow – Sejuk Tanpa AC.</p>
+  <a class="btn" href="#kontak">Konsultasi Gratis</a>
+</section>
+
+<section class="section" id="tentang">
+  <h2>Tentang AeroPod</h2>
+  <div class="card">
+    <p>AeroPod adalah rumah modular ramah lingkungan yang dirancang khusus untuk iklim tropis. Dengan sistem ventilasi pasif AeroFlow, cahaya alami, cross-ventilation, serta vegetasi peneduh, rumah tetap sejuk tanpa pendingin udara buatan.</p>
+  </div>
+
+  <h3>Tim Kami</h3>
+  <div class="grid grid-3">
+    <div class="card">Tim Arsitek & Desain Pasif – Mengembangkan layout, kustomisasi klien, dan optimasi AeroFlow.</div>
+    <div class="card">Workshop Modular – Tempat produksi panel, rangka, dan instalasi cepat di lokasi.</div>
+    <div class="card">Gardener & Spesialis Vegetasi – Mendesain taman peneduh, green barrier, dan rute angin.</div>
+  </div>
+</section>
+
+<section class="section" id="produk">
+  <h2>Produk & Layanan</h2>
+  <div class="grid grid-3">
+    <div class="card">
+      <div class="image-box">Gambar Type A</div>
+      <h3>Type A — Compact</h3>
+      <p>Unit modular kecil untuk keluarga muda. Hemat energi dan cepat dirakit.</p>
+    </div>
+
+    <div class="card">
+      <div class="image-box">Gambar Type B</div>
+      <h3>Type B — Family</h3>
+      <p>Unit dua kamar tidur dengan ventilasi silang optimal dan ruang keluarga besar.</p>
+    </div>
+
+    <div class="card">
+      <div class="image-box">Gambar Type C</div>
+      <h3>Type C — Extended</h3>
+      <p>Unit modular skala besar untuk keluarga yang membutuhkan ruang lebih luas.</p>
+    </div>
+  </div>
+
+  <h3>Layanan AeroPod</h3>
+  <div class="grid grid-2">
+    <div class="card">Konsultasi Desain</div>
+    <div class="card">Instalasi & Perakitan</div>
+    <div class="card">Maintenance Sistem AeroFlow</div>
+    <div class="card">Layanan Vegetasi & Gardening</div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <h2>Prototype & Visual</h2>
+  <div class="grid grid-3">
+    <div class="image-box">3D Mockup</div>
+    <div class="image-box">Sketsa Tampak Depan</div>
+    <div class="image-box">Denah Layout</div>
+  </div>
+</section>
+
+<section class="section" id="blog">
+  <h2>Artikel & Edukasi</h2>
+  <div class="card">
+    <h3>Rumah Modular Medan: Solusi Hemat Energi Modern</h3>
+    <p>Bagaimana AeroPod menghemat energi hingga 40% menggunakan ventilasi pasif.</p>
+  </div>
+  <div class="card">
+    <h3>Mengenal AeroFlow</h3>
+    <p>Sistem ventilasi pasif alami yang menjaga rumah tetap sejuk tanpa AC.</p>
+  </div>
+</section>
+
+<section class="section" id="kontak">
+  <h2>Kontak & Konsultasi</h2>
+  <div class="card">
+    <form>
+      <label>Nama</label><br>
+      <input type="text" style="width:100%; padding:10px; margin-bottom:10px;">
+      <label>Email</label><br>
+      <input type="email" style="width:100%; padding:10px; margin-bottom:10px;">
+      <label>Pesan</label><br>
+      <textarea style="width:100%; padding:10px; height:120px;"></textarea>
+      <br><br>
+      <button class="btn" type="submit">Kirim</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2025 AeroPod – Rumah Modular Tropis
+</footer>
+
+</body>
+</html>
